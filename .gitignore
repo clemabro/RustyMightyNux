@@ -1,0 +1,25 @@
+# Rust
+/target
+Cargo.lock
+
+# Tauri
+src-tauri/target
+src-tauri/gen
+
+# Node
+node_modules
+dist
+*.log
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PDFs (large files)
+*.pdf
